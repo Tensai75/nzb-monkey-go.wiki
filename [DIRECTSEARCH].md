@@ -1,0 +1,84 @@
+This section defines the settings for the included direct search engine.
+
+The direct search engine must be activated in the `[SEARCHENGINES]` by giving `directsearch` a priority number between 1-9.
+
+Because direct search takes the longest it is suggested to use it as the last search engine.
+
+The direct search only works if the `-g` (groups) and `-d` (date) parameter are provided within the nzblnk.
+
+
+## host
+**Default: `host = "news-eu.newshosting.com"`**
+
+Defines the domain name or IP address of the NNTP server of your usenet account.
+
+## port
+**Default: `port = 119`**
+
+Defines the port number to access the NNTP server of your usenet account.
+
+## ssl
+**Default: `ssl = false`**
+
+Defines whether secure SSL connection should be used to connect to the NNTP server of your usenet account.
+
+The possible values are:
+
+- **`true`**
+
+  A secure SSL connection will be used to connect to the NNTP server of your usenet account.
+
+- **`false`**
+
+  A normal insecure connection will be used to connect to the NNTP server of your usenet account.
+
+## username
+**Default: `username = ""`**
+
+Defines the username required to access the NNTP server of your usenet account.
+
+## password = ""
+**Default: `password = ""`**
+
+Defines the password required to access the NNTP server of your usenet account.
+
+## connections
+**Default: `connections = 20`**
+
+Defines the maximum number of connections to be used to access the NNTP server of your usenet account.
+
+## hours
+**Default: `hours = 12`**
+
+Defines the number of hours to search back from the provided date.
+
+If the date was provided as unix timestamp the search will go back to this amount of hours back from the provided timestamp.
+If the date was provided in the format DD.MM.YYYY the whole day will be searched plus this amount of hours back to the previous day.
+
+## scans
+**Default: `scans = 50`**
+
+Defines the number of parallel scans to be performed.
+
+## step
+**Default: `step = 20000`**
+
+Defines the number of articles to load per scan.
+
+## skip
+**Default: `skip = true`**
+
+Defines whether direct search should be skipped when using `[NZBCheck]` -> `best_nzb` and a good nzb file has already been found.
+
+Setting this to `true` avoids useless long searches.
+
+
+The possible values are:
+
+- **`true`**
+
+  If `[NZBCheck]` -> `best_nzb` is set to `true`, direct search will nevertheless be skipped when an nzb file was already found with missing files and segments below the treshold defined by `[NZBCheck]` -> `max_missing_files` and `[NZBCheck]` -> `max_missing_segments_percent`.
+
+- **`false`**
+
+  Direct search will be performed in any case.
