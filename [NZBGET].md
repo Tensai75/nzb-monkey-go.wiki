@@ -55,14 +55,14 @@ Defines the password required to access NZBGet.
 
 Only required if NZBGet is behind a reverse proxy. Defines the base path required to access NZBGet.
 
-## category = ""
+## category
 **Default: `category = ""`**
 
 Defines a default category to be used for NZBGet.
 
 **Note:** If `[GENERAL]` -> `categorize` is set to `on` or `manual` the default category will only be used if no category has been set in the automatic or manual categorizing step.
 
-## addpaused = false
+## addpaused
 **Default: `addpaused = false`**
 
 Defines whether the nzb file is added to the NZBGet download queue as 'paused' or not.
