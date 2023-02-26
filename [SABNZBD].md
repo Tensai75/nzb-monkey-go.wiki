@@ -67,7 +67,7 @@ Only required if SABnzbd is behind a reverse proxy. Defines the base path requir
 
 Defines a default category to be used for SABnzbd.
 
-**Note:** If `[GENERAL]` -> `categorize` is set to `on` or `manual` the default category will only be used if no category has been set in the automatic or manual categorizing step.
+**Note:** If `[GENERAL]` -> `categorize` is set to `auto` or `manual` the default category will only be used if no category has been set in the automatic or manual categorizing step.
 
 ## addpaused
 **Default: `addpaused = false`**
