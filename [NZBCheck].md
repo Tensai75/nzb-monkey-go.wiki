@@ -38,4 +38,4 @@ The possible values are:
 
 - **`false`**
 
-  The search is stop and the nzb file used when an nzb file is found with missing files and segments below the treshold defined by `max_missing_files` and `max_missing_segments_percent`.
+  The search is aborted and the nzb file is used as soon as an nzb file is found whose missing files and segments are below the threshold set by `max_missing_files` and `max_missing_segments_percent`.
