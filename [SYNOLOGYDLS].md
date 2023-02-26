@@ -48,7 +48,7 @@ Defines the username required to access Synology Downloadstation.
 **Note:** This user needs to have sufficient rights to access Synology Downloadstation. 2FA is not supported.
 
 ## pass
-**Default: `basicauth_password = ""`**
+**Default: `pass = ""`**
 
 Defines the password required to access Synology Downloadstation.
 
