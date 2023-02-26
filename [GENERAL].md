@@ -7,40 +7,40 @@ Sets how to handle the nzb files.
 
 The possible values are:
 
-- `EXECUTE`
+- **`EXECUTE`**
 
-  Will download the nzb file and execute the default program associated with the .nzb file extension. Make sure section [EXECUTE] is configured properly.
+  Will download the nzb file and execute the default program associated with the .nzb file extension. Make sure section `[EXECUTE]` is configured properly.
 
-  Execution can be disabled in the [EXECUTE] section in order to have the nzb files downloaded only.
+  Execution can be disabled in the `[EXECUTE]` section in order to have the nzb files downloaded only.
 
-- `SABNZBD`
+- **`SABNZBD`**
 
-  Will send the nzb file to an installation of SABnzbd. Make sure section [SABNZBD] is configured properly.
+  Will send the nzb file to an installation of SABnzbd. Make sure section `[SABNZBD]` is configured properly.
 
-- `NZBGET`
+- **`NZBGET`**
 
-  Will send the nzb file to an installation of NZBGet. Make sure section [NZBGET] is configured properly.
+  Will send the nzb file to an installation of NZBGet. Make sure section `[NZBGET]` is configured properly.
 
-- `SYNOLOGYDLS`
+- **`SYNOLOGYDLS`**
 
-  Will send the nzb file to an installation of Synology Downloadstation. Make sure section [SYNOLOGYDLS] is configured properly.
+  Will send the nzb file to an installation of Synology Downloadstation. Make sure section `[SYNOLOGYDLS]` is configured properly.
 
 ## categorize
 **Default: `categorize = "off"`**
 
-Defines whether a category should be choosen for the nzb file. This is only usefull for the targets supporting categories, i.e. SABNZBD and NZBGET.
+Defines whether a category should be choosen for the nzb file. This is only usefull for the targets supporting categories, i.e. SABnzbd and NZBGet.
 
 The possible values are:
 
-- `off`
+- **`off`**
 
   Will disable categorization.
 
-- `auto`
+- **`auto`**
 
-  Will automatically set a category based on the regular expressions defined in the [CATEGORY] section.
+  Will automatically set a category based on the regular expressions defined in the `[CATEGORY]` section.
 
-- `manual`
+- **`manual`**
 
   Will provide a select menu with the available categories of the target for the user to choose the category.
 
