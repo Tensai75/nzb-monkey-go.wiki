@@ -38,7 +38,7 @@ The possible values are:
 
 - **`auto`**
 
-  Will automatically set a category based on the regular expressions defined in the `[CATEGORY]` section.
+  Will automatically set a category based on the regular expressions defined in the `[CATEGORIZER]` section.
 
 - **`manual`**
 
