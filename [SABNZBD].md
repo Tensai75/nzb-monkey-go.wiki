@@ -45,6 +45,8 @@ The possible values are:
 
 Defines the NZB-Key needed to access the API of SABnzbd. The NZB-Key can be found in the SABnzbd settings.
 
+**Note:** If `[General]` -> `categorize` is set to `manual` the **API-Key** has to be set here instead of the NZB-Key in order to retrieve the categories from SABnzbd.
+
 ## basicauth_username
 **Default: `basicauth_username = ""`**
 
