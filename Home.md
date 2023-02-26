@@ -67,7 +67,7 @@ NZB Monkey Go can be used with flags and parameters via command line, e.g. for s
   Log output to log file `logfile.txt`.
 - **`--register`**
 
-  Register the NZBLNK protocol. Can be used to re-register the config file without haveing to delete/renam the `config.txt` file.
+  Register the NZBLNK protocol. Can be used to re-register the config file without haveing to delete/rename the `config.txt` file.
 - **`--help`, `-h`**
 
   Display a help text and exit.
