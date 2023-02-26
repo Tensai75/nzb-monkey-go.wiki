@@ -1,4 +1,3 @@
-# [GENERAL]
 In this section you can define some general parameters of the program.
 
 ## target
