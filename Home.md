@@ -43,19 +43,19 @@ NZB Monkey Go can be used with flags and parameters via command line, e.g. for s
 ### Option arguments:
 - **`--subject SUBJECT`, `-s SUBJECT`**
 
-  The header/subject to search for. Equivalent to parameter `-s` in a nzblnk.
+  The header/subject to search for. Equivalent to parameter `s` in a nzblnk.
 - **`--title TITLE`, `-t TITLE`**
 
-  The title/tag for the NZB file. Equivalent to parameter `-t` in a nzblnk.
+  The title/tag for the NZB file. Equivalent to parameter `t` in a nzblnk.
 - **`--password PASSWORD`, `-p PASSWORD`**
 
-  The password to extract the download. Equivalent to parameter `-p` in a nzblnk.
+  The password to extract the download. Equivalent to parameter `p` in a nzblnk.
 - **`--group GROUP`, `-g GROUP`**
 
-  The group(s) to search in (several groups seperated with space). Equivalent to parameter `-g` in a nzblnk.
+  The group(s) to search in (several groups seperated with space). Equivalent to parameter `g` in a nzblnk.
 - **`--date DATE`, `-d DATE`**
 
-  The date the upload was posted to Usenet (either in the format DD.MM.YYYY or as a Unix timestamp). Equivalent to parameter `-d` in a nzblnk.
+  The date the upload was posted to Usenet (either in the format DD.MM.YYYY or as a Unix timestamp). Equivalent to parameter `d` in a nzblnk.
 - **`--category CATEGORY`, `-c CATEGORY`**
 
   Force the category to be use for the target (if supportet by the target).
