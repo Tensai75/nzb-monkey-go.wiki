@@ -55,7 +55,7 @@ Only required if SABnzbd is behind an additional Basic Authentication. Defines t
 ## basicauth_password
 **Default: `basicauth_password = ""`**
 
-Only required if SABnzbd is behind an additional Basic Authentication. Defines the Basic Authentication username.
+Only required if SABnzbd is behind an additional Basic Authentication. Defines the Basic Authentication password.
 
 ## basepath
 **Default: `basepath = ""`**
