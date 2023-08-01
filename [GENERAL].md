@@ -53,3 +53,8 @@ Defines the seconds to wait befor ending/closing the program window after the pr
 **Default: `error_wait_time = 10`**
 
 Defines the seconds to wait befor ending/closing the program window after the program ended with an error
+
+## debug
+**Default: `debug = false`**
+
+If set to true, the cmd line output will be saved to the file `logfile.txt` in the same folder as the nzbmonkey-go executable.
