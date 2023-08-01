@@ -50,10 +50,18 @@ Defines the maximum number of connections to be used to access the NNTP server o
 ## hours
 **Default: `hours = 12`**
 
-Defines the number of hours to search back from the provided date.
+Defines the number of hours to search backward from the provided date.
 
 If the date was provided as unix timestamp the search will go back to this amount of hours back from the provided timestamp.
 If the date was provided in the format DD.MM.YYYY the whole day will be searched plus this amount of hours back to the previous day.
+
+## forward_hours
+**Default: `forward_hours = 12`**
+
+Defines the number of hours to search forward from the provided date.
+
+If the date was provided as unix timestamp the search will go forward to this amount of hours from the provided timestamp.
+If the date was provided in the format DD.MM.YYYY the whole day will be searched plus this amount of hours of the next day.
 
 ## scans
 **Default: `scans = 50`**
@@ -82,3 +90,21 @@ The possible values are:
 - **`false`**
 
   Direct search will be performed in any case.
+
+## first_group_only
+**Default: `first_group_only = false`**
+
+If multiple groups are specified, this parameter defines whether to skip searching in the additional groups if one group was already searched without errors.
+
+The chance of getting different results in different groups is virtually zero, so setting this to `true` avoids unnecessarily long searches.
+
+
+The possible values are:
+
+- **`true`**
+
+  The search in further groups is skipped if one group has already been searched without errors.
+
+- **`false`**
+
+  All specified groups will be searched.
