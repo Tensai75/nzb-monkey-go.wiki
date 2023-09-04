@@ -37,9 +37,11 @@ The possible values are:
   Will disable this function.
 
 ## nzbsavepath
-**Default: `nzbsavepath = "./nzb"`**
+**Default: `nzbsavepath = "./Downloads/nzb"`**
 
 Defines the path where to save the nzb files.
+
+It must be either an absolute path or a path relative to the user's home directory.
 
 If the path does not exist the user will be prompted whether the path should be created or not. If the path cannot be created or is not accessible, the program will fail with an error.
 
