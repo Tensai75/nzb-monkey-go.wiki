@@ -5,11 +5,15 @@
 3. For Linux & MacOS only: make the extracted binary executable.
 4. Run the program
 
-With the first run a `config.txt` will be generated in the same folder where the binary is. The `config.txt` is the configuration file and needs to be edited according to your requirements. See further information below. 
+**Windows/MacOS:** With the first run a configuration file `config.txt` will be generated in the same folder where the binary is located.
+
+**Linux:** With the first run a configuration file `nzb-monkey-go.conf` will be generated in the folder `~/.config`.
+
+The configuration file needs to be edited according to your requirements. See further information below. 
 
 For Windows & Linux also the NZBLNK URI protocol is automatically registered to NZB Monkey Go during this first program run. For MacOS some solutions on how to register the protocol for the original NZB Monkey have been discussed on the [NZB Monkey Github Issues page](https://github.com/nzblnk/nzb-monkey/issues/20) which should work for the NZB Monkey Go as well.
 
-If the NZBLNK URI protocol gets de-registered from NZB Monkey Go, it can be re-registered by renameing or removing the `config.txt` from the executable folder and running the binary again. Alternative the protocol can be registered using the `--register` option argument in the command line (see below).
+If the NZBLNK URI protocol gets de-registered from NZB Monkey Go, it can be re-registered by renameing or removing the configuration file and running the binary again. Alternative the protocol can be registered using the `--register` option argument in the command line (see below).
 
 
 # Configuration
