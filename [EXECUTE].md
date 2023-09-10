@@ -54,11 +54,11 @@ The possible values are:
 
 - **`true`**
 
-  Will execute the default program associated with the .nzb file extension.
+  Will disable this function so nzb files are only downloaded.
 
 - **`false`**
 
-  Will disable this function so nzb files are only downloaded.
+  Will execute the default program associated with the .nzb file extension.
 
 ## clean_up_enable
 **Default: `clean_up_enable = false`**
