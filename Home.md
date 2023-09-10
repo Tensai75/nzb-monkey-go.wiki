@@ -18,7 +18,7 @@ If the NZBLNK URI protocol gets de-registered from NZB Monkey Go, it can be re-r
 
 # Configuration
 
-Detailed information regarding the options in the different sections of the `config.txt` can be found here:
+Detailed information about the options in the different sections of `config.txt` or `nzb-monkey-go.conf` respectively can be found here:
 
 #### [[GENERAL]](https://github.com/Tensai75/nzb-monkey-go/wiki/%5BGENERAL%5D)
 #### [[CATEGORIZER]](https://github.com/Tensai75/nzb-monkey-go/wiki/%5BCATEGORIZER%5D)
@@ -68,10 +68,10 @@ NZB Monkey Go can be used with flags and parameters via command line, e.g. for s
   Path to the config file. This option can be used to have different config files for different purposes.
 - **`--debug`**
 
-  Log output to log file `logfile.txt`.
+  Log debug output to log file `logfile.txt` (Windows/MacOs) or `/tmp/nzb-monkey-go.log` (Linux).
 - **`--register`**
 
-  Register the NZBLNK protocol. Can be used to re-register the config file without haveing to delete/rename the `config.txt` file.
+  Register the NZBLNK protocol. Can be used to re-register the config file without haveing to delete/rename the `config.txt` or `nzb-monkey-go.conf` file.
 - **`--help`, `-h`**
 
   Display a help text and exit.
