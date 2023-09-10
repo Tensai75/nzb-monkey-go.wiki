@@ -57,4 +57,4 @@ Defines the seconds to wait befor ending/closing the program window after the pr
 ## debug
 **Default: `debug = false`**
 
-If set to true, the cmd line output will be saved to the file `logfile.txt` in the same folder as the nzbmonkey-go executable.
+If set to true, the cmd line output will be saved to the file `logfile.txt` in the same folder as the nzb-monkey-go executable on Windows and MacOS or to `/tmp/nzb-monkey-go.log` on Linux.
