@@ -37,7 +37,7 @@ The possible values are:
 
 Defines the username required to access the NNTP server of your usenet account.
 
-## password = ""
+## password
 **Default: `password = ""`**
 
 Defines the password required to access the NNTP server of your usenet account.
