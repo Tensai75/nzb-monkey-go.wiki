@@ -47,7 +47,7 @@ NZB Monkey Go can be used with flags and parameters via command line, e.g. for s
 ### Option arguments:
 - **`--subject SUBJECT`, `-s SUBJECT`**
 
-  The header/subject to search for. Equivalent to parameter `s` in a nzblnk.
+  The header/subject to search for. Equivalent to parameter `h` in a nzblnk.
 - **`--title TITLE`, `-t TITLE`**
 
   The title/tag for the NZB file. Equivalent to parameter `t` in a nzblnk.
