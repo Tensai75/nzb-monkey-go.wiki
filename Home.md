@@ -1,8 +1,8 @@
 # Installation
 
-1. Download the correpsonding binary from the [Releases](https://github.com/Tensai75/nzb-monkey-go/releases) page.
-2. Extract the zip file.
-3. For Linux & MacOS only: make the extracted binary executable.
+1. Download the correpsonding binary from the [Releases](https://github.com/Tensai75/nzb-monkey-go/releases/latest) page.
+2. Extract the zip file or install the deb package.
+3. For MacOS only: make an exception for the unsigned binary to run.
 4. Run the program
 
 **Windows/MacOS:** With the first run a configuration file `config.txt` will be generated in the same folder where the binary is located.
