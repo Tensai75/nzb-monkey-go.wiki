@@ -45,6 +45,15 @@ It must be either an absolute path or a path relative to the user's home directo
 
 If the path does not exist the user will be prompted whether the path should be created or not. If the path cannot be created or is not accessible, the program will fail with an error.
 
+## category_folder
+**Default: `category_folder = false`**
+
+New since v0.1.12
+
+If activated and if categories are also activated and a category has been identified, the nzb files are saved in a correspondingly named category subfolder within the nzb file save path, e.g. `"./Downloads/nzb/movies/"` if the identified category name was `movies`.
+
+If the path does not exist the user will be prompted whether the path should be created or not. If the path cannot be created or is not accessible, the program will fail with an error.
+
 ## dontexecute
 **Default: `dontexecute = true`**
 
