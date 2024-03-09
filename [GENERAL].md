@@ -5,6 +5,9 @@ In this section you can define some general parameters of the program.
 
 Sets how to handle the nzb files.
 
+Since v0.1.12 it is possible to set several handlers by seperating them with commas, e.g.
+`target = "EXECUTE,SABNZBD"`
+
 The possible values are:
 
 - **`EXECUTE`**
@@ -25,7 +28,7 @@ The possible values are:
 
   Will send the nzb file to an installation of Synology Downloadstation. Make sure section `[SYNOLOGYDLS]` is configured properly.
 
-## categorize
+#### categorize
 **Default: `categorize = "off"`**
 
 Defines whether a category should be choosen for the nzb file. This is only usefull for the targets supporting categories, i.e. SABnzbd and NZBGet.
