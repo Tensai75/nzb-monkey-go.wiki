@@ -83,3 +83,19 @@ The possible values are:
 - **`false`**
 
   The nzb file is added to SABnzbd download queue normally and SABnzbd will start the download without any further user interaction.
+
+## compression
+**Default: `compression = "none"`**
+
+Defines whether the nzb file is compressed before being uploaded to SABnzbd.
+Compression is mainly useful if the SABnzbd instance is located on a remote computer.
+
+The possible values are:
+
+- **`"none"`**
+
+  The nzb file is uploaded uncompressed to SABnzbd.
+
+- **`"zip"`**
+
+  The nzb file is compressed using zip compression before it is uploaded to SABnzbd.
