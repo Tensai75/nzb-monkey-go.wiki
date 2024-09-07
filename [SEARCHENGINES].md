@@ -3,9 +3,9 @@ This section defines which search engines are used in which order.
 The following serach engines are available:
 
 - **`nzbindex`**
+- **`nzbindex_beta`**
 - **`nzbking`**
 - **`binsearch`**
-- **`binsearch_alternative`**
 - **`directsearch`**
 
 ## Example:
@@ -13,9 +13,9 @@ The following serach engines are available:
 ```
 [SEARCHENGINES]
 nzbindex =  1
+nzbindex_beta = 1
 nzbking =  2
 binsearch =  3
-binsearch_alternative = 3
 directsearch = 4
 ```
 
