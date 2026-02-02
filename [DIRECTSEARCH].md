@@ -76,12 +76,12 @@ If it is set too high, you will have a high speed at the beginning, but this wil
 ## overview_timeout
 **Default: `overview_timeout = 5`
 
-# Defines the number of seconds after which an overview request is considered stalled.
+Defines the number of seconds after which an overview request is considered stalled.
 
 ## overview_retries
 **Default: `overview_retries = 3`
 
-# Defines the number of retry attempts when an overview request is stalled.
+Defines the number of retry attempts when an overview request is stalled.
 
 ## skip
 **Default: `skip = true`**
