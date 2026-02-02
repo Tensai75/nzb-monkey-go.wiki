@@ -45,7 +45,9 @@ Defines the password required to access the NNTP server of your usenet account.
 ## connections
 **Default: `connections = 20`**
 
-Defines the maximum number of connections to be used to access the NNTP server of your usenet account.
+Defines the number of connections to be used for concurrent overview requests.
+
+For better speed, this value should be as high as possible without exceeding the maximum number of connections allowed by your Usenet provider.
 
 ## hours
 **Default: `hours = 12`**
@@ -63,15 +65,23 @@ Defines the number of hours to search forward from the provided date.
 If the date was provided as unix timestamp the search will go forward to this amount of hours from the provided timestamp.
 If the date was provided in the format DD.MM.YYYY the whole day will be searched plus this amount of hours of the next day.
 
-## scans
-**Default: `scans = 50`**
-
-Defines the number of parallel scans to be performed.
-
 ## step
 **Default: `step = 20000`**
 
-Defines the number of articles to load per scan.
+Defines the number of articles to read per overview request.
+
+This is, along with `connections`, the main parameter that influences the speed of the directsearch. If it is set too low, not all connections can be used and a message appears at the end of the directsearch indicating that the `step` parameter should be increased.
+If it is set too high, you will have a high speed at the beginning, but this will drop rapidly towards the end, as only a few connections will be processing the remaining articles and it can take a very long time to complete the last one per cent.
+
+## overview_timeout
+**Default: `overview_timeout = 5`
+
+# Defines the number of seconds after which an overview request is considered stalled.
+
+## overview_retries
+**Default: `overview_retries = 3`
+
+# Defines the number of retry attempts when an overview request is stalled.
 
 ## skip
 **Default: `skip = true`**
