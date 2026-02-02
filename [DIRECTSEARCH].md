@@ -74,12 +74,12 @@ This is, along with `connections`, the main parameter that influences the speed 
 If it is set too high, you will have a high speed at the beginning, but this will drop rapidly towards the end, as only a few connections will be processing the remaining articles and it can take a very long time to complete the last one per cent.
 
 ## overview_timeout
-**Default: `overview_timeout = 5`
+**Default: `overview_timeout = 5`**
 
 Defines the number of seconds after which an overview request is considered stalled.
 
 ## overview_retries
-**Default: `overview_retries = 3`
+**Default: `overview_retries = 3`**
 
 Defines the number of retry attempts when an overview request is stalled.
 
