@@ -118,3 +118,57 @@ The possible values are:
 - **`false`**
 
   All specified groups will be searched.
+
+## use_ansi_codes
+**Default: `use_ansi_codes = true`**
+
+This parameter defines whether ANSI codes are used to display the progress bar.
+
+The use of ANSI codes ensures a smoother display and reduces flickering, but may not be supported by all terminals.
+
+
+The possible values are:
+
+- **`true`**
+
+  ANSI codes are used to display the progress bar.
+
+- **`false`**
+
+  Standard control characters such as `\r` and `\l` are used to display the progress bar.
+
+## show_counter
+**Default: `show_counter = true`**
+
+This parameter defines whether the message counter is displayed in the progress bar during the message scan.
+
+
+The possible values are:
+
+- **`true`**
+
+  The message counter is displayed.
+
+- **`false`**
+
+  The message counter is not displayed.
+
+## one_instance_only
+**Default: `one_instance_only = true`**
+
+This parameter defines whether the direct search is limited to one instance at a time.
+
+Limiting the direct search to one instance at a time prevents ‘too many connections’ errors if multiple searches are started simultaneously.
+
+This restriction is enforced by a lock file created in the operating system’s temporary folder.
+
+
+The possible values are:
+
+- **`true`**
+
+  Only one instance of the direct search is allowed at a time.
+
+- **`false`**
+
+  No restriction.
