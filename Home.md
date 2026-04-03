@@ -29,6 +29,7 @@ Detailed information about the options in the different sections of `config.txt`
 #### [[NZBCheck]](https://github.com/Tensai75/nzb-monkey-go/wiki/%5BNZBCheck%5D)
 #### [[CATEGORIZER]](https://github.com/Tensai75/nzb-monkey-go/wiki/%5BCATEGORIZER%5D)
 #### [[SEARCHENGINES]](https://github.com/Tensai75/nzb-monkey-go/wiki/%5BSEARCHENGINES%5D)
+#### [[EASYNEWS]](https://github.com/Tensai75/nzb-monkey-go/wiki/%5BEASYNEWS%5D)
 #### [[DIRECTSEARCH]](https://github.com/Tensai75/nzb-monkey-go/wiki/%5BDIRECTSEARCH%5D)
 
 
